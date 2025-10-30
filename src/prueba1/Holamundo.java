@@ -29,5 +29,7 @@ public class Holamundo {
                            " (" + edadMenor + " años)");
         System.out.println("Alumno mayor: " + nombres[posMayor] +
                            " (" + edadMayor + " años)");
+        System.out.println("gracias por usar el programa");
+        
     }
 }
